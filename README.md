@@ -212,3 +212,17 @@ docker run --rm --gpus 1 -e JAX_PLATFORMS=cuda --shm-size=8g --user "$(id -u):$(
 [License](runtime/LICENSE) · [Third-party notices](runtime/THIRD_PARTY_NOTICES.md)
 
 ## Citation
+
+If you use this code in your research, please cite [Coding Agents Are Zero-Shot Coordinators](https://arxiv.org/abs/2611.37528).
+
+```bibtex
+@misc{chirra2026codingagentszeroshotcoordinators,
+  title = {Coding Agents Are Zero-Shot Coordinators},
+  author = {Shashank Reddy Chirra and Ryo Nakahashi and Shimon Whiteson and Jakob Foerster},
+  year = {2026},
+  eprint = {2611.37528},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.LG},
+  url = {https://arxiv.org/abs/2611.37528}
+}
+```
